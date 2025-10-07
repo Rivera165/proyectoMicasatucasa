@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Depadex - Catálogo</title>
+  <link rel="stylesheet" href="csspantalla2.css">
+</head>
+<body>
+
+  <!-- Header y menú igual que tus otras pantallas -->
+  <header> 
+    <div class="header-content">
+    <!-- Logo + título -->
+    <div class="logo-title">
+      <img src="Logo Jenni proyecto-Photoroom.png" alt="Logo">
+      <span>Mi casa es tu casa</span>
+    </div>
+
+    <!-- Bloque de usuario a la derecha -->
+    <div class="user-block">
+      <span>Admin</span>
+      <img src="admin.jpg" alt="Perfil" class="profile-img">
+    </div>
+  </div>
+  </header>
+  <nav class="menu"> 
+    <a href="proyectoJenni.html">Misión y Visión</a>
+    <a href="pantalla2catalogo.html">Depadex</a>
+    <a href="pantalla3rooflix.html">Rooflix & Chill</a>
+    <a href="agregar.html">Agregar</a>
+  </nav>
+
+  <!-- En pantalla2catalogo.html, después del menú y antes del contenido-principal -->
+<div class="barra-busqueda">
+    <input type="text" id="inputBusqueda" placeholder="🔍 Buscar por nombre...">
+</div>
+
+  <!-- Catálogo -->
+  <div class="contenido-principal">
+    <div class="contenedor-nodos" id="catalogo">
+      <!-- Los nodos se generarán dinámicamente con JS -->
+    </div>
+  </div>
+
+  <script src="jscatalogo.js"></script>
+</body>
+</html>
+

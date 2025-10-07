@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooflix - Agregar Casa</title>
+  <link rel="stylesheet" href="cssagregar.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo-title">
+        <img src="Logo Jenni proyecto-Photoroom.png" alt="Logo">
+        <span>Mi casa es tu casa</span>
+      </div>
+      <div class="user-block">
+        <span>Admin</span>
+        <img src="admin.jpg" alt="Perfil" class="profile-img">
+      </div>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <a href="proyectoJenni.html">Misión y Visión</a>
+    <a href="pantalla2catalogo.html">Depadex</a>
+    <a href="pantalla3rooflix.html">Rooflix & Chill</a>
+    <a href="agregar.html">Agregar</a>
+  </nav>
+
+  <div class="form-container">
+    <h2 style="text-align: center; color: #333; margin-bottom: 30px;">Agregar Nueva Casa</h2>
+    
+    <form id="formAgregarCasa">
+      <div class="form-group">
+        <label for="nombre">Nombre de la Casa:</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Casa Moderna con Piscina">
+      </div>
+
+      <div class="form-group">
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" name="descripcion" required placeholder="Describe la casa..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="precio">Precio:</label>
+        <input type="text" id="precio" name="precio" required placeholder="Ej: $250,000">
+      </div>
+
+      <div class="form-group">
+        <label for="imagen">URL de la Imagen (opcional):</label>
+        <input type="text" id="imagen" name="imagen" placeholder="Ej: ./casa-nueva.jpg">
+      </div>
+
+      <div class="form-group">
+        <label for="archivo">O subir imagen:</label>
+        <input type="file" id="archivo" name="archivo" accept="image/*">
+        <div id="vistaPrevia" style="margin-top: 10px;"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="ubicacion">Ubicación:</label>
+        <input type="text" id="ubicacion" name="ubicacion" required placeholder="Ej: Ciudad A">
+      </div>
+
+      <button type="submit" class="btn-submit">Agregar Casa</button>
+    </form>
+
+    <div id="mensajeExito" class="success-message">
+      ¡Casa agregada exitosamente! 🎉
+    </div>
+  </div>
+
+  <script src="jsagregar.js"></script>
+</body>
+</html>

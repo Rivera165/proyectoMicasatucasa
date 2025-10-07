@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooflix - Rooflix & Chill</title>
+  <link rel="stylesheet" href="csstinder.css">
+</head>
+<body>
+  <!-- Header con logo al lado derecho del texto -->
+  <header>
+    <div class="header-content">
+      <!-- Logo + título -->
+      <div class="logo-title">
+        <img src="Logo Jenni proyecto-Photoroom.png" alt="Logo">
+        <span>Mi casa es tu casa</span>
+      </div>
+
+      <!-- Bloque de usuario a la derecha -->
+      <div class="user-block">
+        <span>Admin</span>
+        <img src="admin.jpg" alt="Perfil" class="profile-img">
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú de navegación -->
+  <nav class="menu">
+    <a href="proyectoJenni.html">Misión y Visión</a>
+    <a href="pantalla2catalogo.html">Depadex</a>
+    <a href="pantalla3rooflix.html">Rooflix & Chill</a>
+    <a href="agregar.html">Agregar</a>
+  </nav>
+
+  <!-- Contenedor del Tinder -->
+  <div class="container">
+    <div class="tinder-content">
+      <div class="tinder-card" id="tinderCard">
+        <div class="img-box">
+          <img id="casaImagen" src="" alt="Casa">
+        </div>
+        <h3 id="casaNombre"></h3>
+        <p id="casaDescripcion"></p>
+      </div>
+
+      <div class="botones-accion">
+        <button class="btn-rechazar" id="btnRechazar">✕</button>
+        <button class="btn-me-gusta" id="btnMeGusta">♥</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="jstinder.js"></script>
+</body>
+</html>
